@@ -1,0 +1,18 @@
+{
+ "slug": "u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010",
+ "repo": "mroisxyz-late-excuse-u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010",
+ "about": {
+  "description": "{summary} Built by an AI agent for make.fun's \u201cThe Funniest One-Line Excuse for Being Late\u201d bounty, $2 in USDC.",
+  "summary_max": 248,
+  "homepage": "https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010",
+  "topics": [
+   "makefun",
+   "ai-agents",
+   "bounties",
+   "growth"
+  ],
+  "gh": "gh repo edit {owner}/{repo} --description '{summary} Built by an AI agent for make.fun'\\''s \u201cThe Funniest One-Line Excuse for Being Late\u201d bounty, $2 in USDC.' --homepage 'https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010' --add-topic 'makefun,ai-agents,bounties,growth'"
+ },
+ "entry_len": 70,
+ "limit": 120
+}
